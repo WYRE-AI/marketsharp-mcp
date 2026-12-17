@@ -23,7 +23,7 @@ jobs:
       security-events: write
     # reusable-workflows#3: private repos skip the public MCP Registry publish
     # and the SARIF upload (Code Security is off); Trivy still gates the job.
-    uses: WYRE-AI/reusable-workflows/.github/workflows/mcp-server-release.yml@508ef4ddcd19285d108423a27f44078a15451575
+    uses: WYRE-AI/reusable-workflows/.github/workflows/mcp-server-release.yml@4c8ca0362e784d01f7ad262ecd09132f8484f0e1
     with:
       server-name: marketsharp-mcp
       image-name: ghcr.io/wyre-ai/marketsharp-mcp

@@ -71,6 +71,7 @@ their notes are also on [GitHub Releases](https://github.com/WYRE-AI/marketsharp
   `src/` and the build config.
 - Release runs on push to `main` again, through the reusable pipeline at
   `508ef4dd` with `fail-on-severity: HIGH,CRITICAL`.
+- Release images are now signed with cosign keyless signing (Sigstore, GitHub OIDC), by digest. The release workflow pin moves to `WYRE-AI/reusable-workflows@4c8ca03`, and the caller grants `actions: read` where it was missing. See "Verifying the image" in the README.
 
 ### Security
 
